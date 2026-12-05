@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhaka Zoo BD — Bangladesh National Zoo Guide</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>🦁 Dhaka Zoo BD</h1>
+    <p class="tagline" data-i18n="tagline">Your offline guide to Bangladesh National Zoo, Mirpur</p>
+    <div class="stats">
+      <span id="statAnimals">2,150 animals</span>
+      <span id="statSpecies">191 species</span>
+      <span id="statAcres">186 acres</span>
+      <span id="statOpened">opened 1974</span>
+    </div>
+    <button id="langBtn" class="lang">বাংলা</button>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="animals" data-i18n="tabAnimals">Animals</button>
+  <button class="tab" data-tab="plan" data-i18n="tabPlan">Plan Visit</button>
+  <button class="tab" data-tab="quiz" data-i18n="tabQuiz">Quiz</button>
+  <button class="tab" data-tab="mine" data-i18n="tabMine">My Visit</button>
+</nav>
+
+<main>
+  <section id="panel-animals" class="panel active">
+    <div class="toolbar">
+      <input id="searchInput" type="search" data-i18n-ph="searchPh" placeholder="Search animals… e.g. tiger, হাতি" aria-label="Search animals">
+      <button id="favsOnlyBtn" class="chip-btn">★ Favourites only</button>
+    </div>
+    <div id="catChips" class="chips"></div>
+    <p id="animalCount" class="meta"></p>
+    <div id="animalGrid" class="grid"></div>
+  </section>
+
+  <section id="panel-plan" class="panel">
+    <h2 data-i18n="planTitle">Plan your visit</h2>
+    <div class="status-box">
+      <span id="openBadge" class="badge">…</span>
+      <p id="hoursToday" class="meta"></p>
+      <p id="summerHours" class="meta"></p>
+      <p id="winterHours" class="meta"></p>
+      <p id="closedSun" class="meta"></p>
+      <label class="holiday"><input type="checkbox" id="holidayChk"> <span id="holidayLabel">Today is a public holiday</span></label>
+      <p id="holidayNote" class="meta"></p>
+      <p class="meta"><strong id="addrLabel">Address</strong>: <span id="zooAddr"></span></p>
+    </div>
+
+    <h3 data-i18n="ticketTitle">Ticket calculator</h3>
+    <div class="calc">
+      <label><span data-i18n="adults">Adults (2+)</span><input id="calcAdults" type="number" min="0" value="2"></label>
+      <label><span data-i18n="children">Children under 2</span><input id="calcChildren" type="number" min="0" value="0"></label>
+      <label><span data-i18n="students">Students (with ID)</span><input id="calcStudents" type="number" min="0" value="0"></label>
+      <label class="check"><input type="checkbox" id="calcMuseum"> <span data-i18n="museum">Add museum tickets (৳10 each)</span></label>
+      <p id="calcEntry" class="meta"></p>
+      <p id="calcMuseumFee" class="meta"></p>
+      <p id="calcTotal" class="total"></p>
+      <p id="priceNote" class="meta"></p>
+    </div>
+
+    <h3 data-i18n="routesTitle">How to get there</h3>
+    <div id="routesList" class="grid"></div>
+
+    <h3 data-i18n="tipsTitle">Visitor tips</h3>
+    <ul id="tipsList" class="tips"></ul>
+  </section>
+
+  <section id="panel-quiz" class="panel">
+    <h2 data-i18n="quizTitle">Zoo quiz</h2>
+    <div id="quizBox"></div>
+  </section>
+
+  <section id="panel-mine" class="panel">
+    <h2 data-i18n="checkTitle">Visit checklist</h2>
+    <p class="meta"><span id="checkCount"></span></p>
+    <ul id="checkList" class="checklist"></ul>
+    <button id="resetChecklistBtn" class="secondary" data-i18n="reset">Reset checklist</button>
+
+    <h3>★ <span data-i18n="favsOnly">Favourites only</span> (<span id="favCount">0</span>)</h3>
+    <ul id="favList" class="checklist"></ul>
+    <p class="meta"><span data-i18n="best">Best</span>: <span id="bestScore">0/8</span></p>
+
+    <h3>Data</h3>
+    <div class="data-tools">
+      <button id="exportBtn" class="secondary" data-i18n="exportBtn">Export data</button>
+      <label class="secondary file-btn"><span data-i18n="importBtn">Import data</span><input type="file" id="importFile" accept="application/json" hidden></label>
+      <button id="eraseBtn" class="danger" data-i18n="eraseBtn">Erase all data</button>
+    </div>
+    <p id="dataMsg" class="meta"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Offline guide · No network requests · Data stored only in your browser · Ticket prices are typical — confirm at the gate.</p>
+  <p>Bangladesh National Zoo, Mirpur — opened 23 June 1974 · ~2,150 animals · 191 species · 186 acres</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
