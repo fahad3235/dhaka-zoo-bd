@@ -2,7 +2,7 @@
 
 Offline bilingual (English / বাংলা) visitor guide to the **Bangladesh National Zoo, Mirpur, Dhaka** — animals, ticket calculator, opening hours, how to get there, a visit checklist and a quiz. No account, no network, no server: everything runs in the browser and all personal data stays in `localStorage`.
 
-> Factory run **#545** — 2026-12-05, 17:00 slot. Status: **PUBLISHED_AND_VERIFIED** (repo + live Pages site, see below).
+> Factory run **#546** — 2026-12-05, 17:00 slot. Status: **PUBLISHED_AND_VERIFIED** (repo + live Pages site, see below).
 
 - **Live site:** https://fahad3235.github.io/dhaka-zoo-bd/
 - **Repo:** https://github.com/fahad3235/dhaka-zoo-bd

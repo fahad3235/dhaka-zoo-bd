@@ -1,4 +1,4 @@
-# TEST_RESULTS.md — Dhaka Zoo BD (run #545, 2026-12-05)
+# TEST_RESULTS.md — Dhaka Zoo BD (run #546, 2026-12-05)
 
 ## Ground truth (verified 2026-12-05 by web search)
 
